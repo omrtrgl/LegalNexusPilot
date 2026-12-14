@@ -1,0 +1,111 @@
+244	lnp	Hazır	0	Bugün	bugun		0
+245	lnp	Hazır	0	Hafta	hafta		0
+246	lnp	Hazır	0	Tüm Görevler	tum		0
+248	lnp	Hazır	0	Tüm listeler	listeler		0
+264	lnp	Favori	0	Favoriler	favori		0
+265	lnp	Hazır	0	Bana Atananlar	bana		0
+266	lnp	Hazır	0	Atadığım Görevler	atadigim		0
+268	lnp	Hazır	0	Tamamlananlar	tamamlanan		0
+269	lnp	Hazır	0	Tamamlanmayanlar	tamamlanmayan		0
+270	lnp	Klasör	0	adliyede yapılacaklar	klasor		0
+271	lnp	Klasör	0	büroda yapılacaklar	klasor		0
+276	lnp	Sabit	0	Sabitlenen görevler	sabit		0
+277	lnp4	Hazır	0	Tüm Görevler	tum		0
+278	lnp4	Hazır	0	Bugün	bugun		0
+279	lnp4	Hazır	0	Hafta	hafta		0
+280	lnp4	Hazır	0	Bana Atananlar	bana		0
+281	lnp4	Hazır	0	Atadığım Görevler	atadigim		0
+283	lnp4	Hazır	0	Tamamlananlar	tamamlanan		0
+284	lnp4	Hazır	0	Tamamlanmayanlar	tamamlanmayan		0
+287	lnp4	Hazır	0	Tüm listeler	listeler		0
+288	lnp4	Favori	0	Favoriler	favori		0
+289	lnp4	Sabit	0	Sabitlenen görevler	sabit		0
+290	lnp4	Klasör	0	Kişisel	klasor		0
+291	lnp4	Liste	290	Kişisel	kisisel		0
+292	lnp4	Klasör	0	İş	klasor		0
+293	lnp4	Liste	292	İş Öncelikleri	is		0
+294	lnp4	Klasör	0	Ev	klasor		0
+295	lnp4	Liste	294	Ev Bakımı	ev		0
+296	lnp4	Klasör	0	Aile	klasor		0
+297	lnp4	Liste	296	Aile Planlaması	aile		0
+298	lnp4	Klasör	0	Okul	klasor		0
+299	lnp4	Liste	298	Okul	okul		0
+300	lnp4	Klasör	0	Yan Projeler	klasor		0
+301	lnp4	Liste	300	Yan Projeler	proje		0
+303	lnp	Hazır	0	Gecikenler	geciken		0
+304	lnp	Başlık	0	KLASÖRLER	baslik		0
+305	lnp2	Hazır	0	Tüm Görevler	tum		0
+306	lnp2	Hazır	0	Gecikenler	geciken		0
+307	lnp2	Hazır	0	Bugün	bugun		0
+308	lnp2	Hazır	0	Hafta	hafta		0
+309	lnp2	Hazır	0	Bana Atananlar	bana		0
+310	lnp2	Hazır	0	Atadığım Görevler	atadigim		0
+311	lnp2	Hazır	0	Tamamlananlar	tamamlanan		0
+312	lnp2	Hazır	0	Tamamlanmayanlar	tamamlanmayan		0
+313	lnp2	Hazır	0	Tüm listeler	listeler		0
+314	lnp2	Başlık	0	KLASÖRLER	baslik		0
+315	lnp2	Favori	0	Favoriler	favori		0
+316	lnp2	Sabit	0	Sabitlenen görevler	sabit		0
+317	lnp2	Klasör	0	Kişisel	klasor		0
+318	lnp2	Liste	317	Kişisel	kisisel		0
+319	lnp2	Klasör	0	İş	klasor		0
+320	lnp2	Liste	319	İş Öncelikleri	is		0
+321	lnp2	Klasör	0	Ev	klasor		0
+322	lnp2	Liste	321	Ev Bakımı	ev		0
+323	lnp2	Klasör	0	Aile	klasor		0
+324	lnp2	Liste	323	Aile Planlaması	aile		0
+325	lnp2	Klasör	0	Okul	klasor		0
+326	lnp2	Liste	325	Okul	okul		0
+327	lnp2	Klasör	0	Yan Projeler	klasor		0
+328	lnp2	Liste	327	Yan Projeler	proje		0
+329	lnp	Hazır	0	Onay Bekleyenler	onay		0
+330	lnp4	Hazır	0	Gecikenler	geciken		0
+331	lnp4	Başlık	0	KLASÖRLER	baslik		0
+334	lnp3	Hazır	0	Tüm Görevler	tum		0
+335	lnp3	Hazır	0	Gecikenler	geciken		0
+336	lnp3	Hazır	0	Bugün	bugun		0
+337	lnp3	Hazır	0	Hafta	hafta		0
+338	lnp3	Hazır	0	Bana Atananlar	bana		0
+339	lnp3	Hazır	0	Atadığım Görevler	atadigim		0
+340	lnp3	Hazır	0	Tamamlananlar	tamamlanan		0
+341	lnp3	Hazır	0	Tamamlanmayanlar	tamamlanmayan		0
+342	lnp3	Hazır	0	Tüm listeler	listeler		0
+343	lnp3	Başlık	0	KLASÖRLER	baslik		0
+344	lnp3	Favori	0	Favoriler	favori		0
+345	lnp3	Sabit	0	Sabitlenen görevler	sabit		0
+346	lnp3	Klasör	0	Kişisel	klasor		0
+347	lnp3	Liste	346	Kişisel	kisisel		0
+348	lnp3	Klasör	0	İş	klasor		0
+349	lnp3	Liste	348	İş Öncelikleri	is		0
+350	lnp3	Klasör	0	Ev	klasor		0
+351	lnp3	Liste	350	Ev Bakımı	ev		0
+352	lnp3	Klasör	0	Aile	klasor		0
+353	lnp3	Liste	352	Aile Planlaması	aile		0
+354	lnp3	Klasör	0	Okul	klasor		0
+355	lnp3	Liste	354	Okul	okul		0
+356	lnp3	Klasör	0	Yan Projeler	klasor		0
+357	lnp3	Liste	356	Yan Projeler	proje		0
+631	lnp5	Hazır	0	Tüm Görevler	tum		0
+632	lnp5	Hazır	0	Gecikenler	geciken		0
+633	lnp5	Hazır	0	Bugün	bugun		0
+634	lnp5	Hazır	0	Hafta	hafta		0
+635	lnp5	Hazır	0	Bana Atananlar	bana		0
+636	lnp5	Hazır	0	Atadığım Görevler	atadigim		0
+637	lnp5	Hazır	0	Tamamlananlar	tamamlanan		0
+638	lnp5	Hazır	0	Tamamlanmayanlar	tamamlanmayan		0
+639	lnp5	Hazır	0	Tüm listeler	listeler		0
+640	lnp5	Başlık	0	KLASÖRLER	baslik		0
+641	lnp5	Favori	0	Favoriler	favori		0
+642	lnp5	Sabit	0	Sabitlenen görevler	sabit		0
+643	lnp5	Klasör	0	Kişisel	klasor		0
+644	lnp5	Liste	643	Kişisel	kisisel		0
+645	lnp5	Klasör	0	İş	klasor		0
+646	lnp5	Liste	645	İş Öncelikleri	is		0
+647	lnp5	Klasör	0	Ev	klasor		0
+648	lnp5	Liste	647	Ev Bakımı	ev		0
+649	lnp5	Klasör	0	Aile	klasor		0
+650	lnp5	Liste	649	Aile Planlaması	aile		0
+651	lnp5	Klasör	0	Okul	klasor		0
+652	lnp5	Liste	651	Okul	okul		0
+653	lnp5	Klasör	0	Yan Projeler	klasor		0
+654	lnp5	Liste	653	Yan Projeler	proje		0
